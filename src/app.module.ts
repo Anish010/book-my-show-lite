@@ -7,6 +7,8 @@ import { HoldsModule } from './holds/holds.module';
 import { BookingsModule } from './bookings/bookings.module';
 import { PaymentsModule } from './payments/payments.module';
 import { DatabaseModule } from './database/database.module';
+import { UsersModule } from './users/users.module';
+import { AuthModule } from './auth/auth.module';
 
 @Module({
   imports: [
@@ -15,7 +17,7 @@ import { DatabaseModule } from './database/database.module';
       envFilePath: '.env',
     }),
 
-    CatalogModule, HoldsModule, BookingsModule, PaymentsModule, DatabaseModule],
+    CatalogModule, HoldsModule, BookingsModule, PaymentsModule, DatabaseModule, UsersModule, AuthModule],
   controllers: [AppController],
   providers: [AppService],
 })
