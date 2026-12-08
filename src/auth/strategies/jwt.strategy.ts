@@ -9,7 +9,6 @@ import {
     Strategy,
 } from 'passport-jwt';
 import { UsersService } from '../../users/users.service';
-import { config } from 'process';
 
 interface JwtPayload {
     sub: string;
