@@ -10,6 +10,8 @@ import { DatabaseModule } from './database/database.module';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth/auth.module';
 import { MoviesModule } from './movies/movies.module';
+import { ScreensModule } from './screens/screens.module';
+import { AdminScreensControllerController } from './src/screens/admin-screens.controller.controller';
 
 @Module({
   imports: [
@@ -18,8 +20,8 @@ import { MoviesModule } from './movies/movies.module';
       envFilePath: '.env',
     }),
 
-    CatalogModule, HoldsModule, BookingsModule, PaymentsModule, DatabaseModule, UsersModule, AuthModule, MoviesModule],
-  controllers: [AppController],
+    CatalogModule, HoldsModule, BookingsModule, PaymentsModule, DatabaseModule, UsersModule, AuthModule, MoviesModule, ScreensModule],
+  controllers: [AppController, AdminScreensControllerController],
   providers: [AppService],
 })
 export class AppModule {}
